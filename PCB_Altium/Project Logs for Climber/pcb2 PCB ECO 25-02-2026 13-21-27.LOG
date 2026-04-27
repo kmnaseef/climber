@@ -1,0 +1,134 @@
+Added Component: Designator=Conn1(Type_C_Female_Port_4_Pin)
+Added Component: Designator=D1(SMC)
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "DO-214-AB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "DO-214-AB/SMC; 2 C-Bend Leads; Body 7.9 x 5.9 mm, inc. leads (LxW)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SMC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Sep-1996"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=D2(SMC)
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "DO-214-AB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "DO-214-AB/SMC; 2 C-Bend Leads; Body 7.9 x 5.9 mm, inc. leads (LxW)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SMC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Sep-1996"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=R1(AXIAL-0.3)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.3 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=U1(XCVR_ESP32S3WROOM1N8R8)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ESP32-S3-WROOM-1-N8R8/Espressif+Systems/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Espressif Systems"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESP32-S3-WROOM-1-N8R8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search?q=ESP32-S3-WROOM-1-N8R8&ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ESP32-S3-WROOM-1-N8R8/Espressif+Systems/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=V_reg1(AMS1117 Breakout Board)
+Added Pin To Net: NetName=3.3V Pin=R1-2
+Added Pin To Net: NetName=3.3V Pin=U1-2
+Added Pin To Net: NetName=3.3V Pin=V_reg1-VOUT
+Added Net: Name=3.3V
+Added Pin To Net: NetName=Battery Pin=D2-1
+Added Net: Name=Battery
+Added Pin To Net: NetName=EN Pin=R1-1
+Added Pin To Net: NetName=EN Pin=U1-3
+Added Net: Name=EN
+Added Pin To Net: NetName=GND Pin=Conn1-GND
+Added Pin To Net: NetName=GND Pin=U1-1
+Added Pin To Net: NetName=GND Pin=U1-40
+Added Pin To Net: NetName=GND Pin=V_reg1-GND
+Added Net: Name=GND
+Added Pin To Net: NetName=io00 Pin=U1-27
+Added Net: Name=io00
+Added Pin To Net: NetName=io01 Pin=U1-39
+Added Net: Name=io01
+Added Pin To Net: NetName=io02 Pin=U1-38
+Added Net: Name=io02
+Added Pin To Net: NetName=io03 Pin=U1-15
+Added Net: Name=io03
+Added Pin To Net: NetName=io04 Pin=U1-4
+Added Net: Name=io04
+Added Pin To Net: NetName=io05 Pin=U1-5
+Added Net: Name=io05
+Added Pin To Net: NetName=io06 Pin=U1-6
+Added Net: Name=io06
+Added Pin To Net: NetName=io07 Pin=U1-7
+Added Net: Name=io07
+Added Pin To Net: NetName=io08 Pin=U1-12
+Added Net: Name=io08
+Added Pin To Net: NetName=io09 Pin=U1-17
+Added Net: Name=io09
+Added Pin To Net: NetName=io10 Pin=U1-18
+Added Net: Name=io10
+Added Pin To Net: NetName=io11 Pin=U1-19
+Added Net: Name=io11
+Added Pin To Net: NetName=io12 Pin=U1-20
+Added Net: Name=io12
+Added Pin To Net: NetName=io13 Pin=U1-21
+Added Net: Name=io13
+Added Pin To Net: NetName=io14 Pin=U1-22
+Added Net: Name=io14
+Added Pin To Net: NetName=io15 Pin=U1-8
+Added Net: Name=io15
+Added Pin To Net: NetName=io16 Pin=U1-9
+Added Net: Name=io16
+Added Pin To Net: NetName=io17 Pin=U1-10
+Added Net: Name=io17
+Added Pin To Net: NetName=io18 Pin=U1-11
+Added Net: Name=io18
+Added Pin To Net: NetName=io19_D- Pin=Conn1-DM
+Added Pin To Net: NetName=io19_D- Pin=U1-13
+Added Net: Name=io19_D-
+Added Pin To Net: NetName=io20_D+ Pin=Conn1-DP
+Added Pin To Net: NetName=io20_D+ Pin=U1-14
+Added Net: Name=io20_D+
+Added Pin To Net: NetName=io21 Pin=U1-23
+Added Net: Name=io21
+Added Pin To Net: NetName=io35 Pin=U1-28
+Added Net: Name=io35
+Added Pin To Net: NetName=io36 Pin=U1-29
+Added Net: Name=io36
+Added Pin To Net: NetName=io37 Pin=U1-30
+Added Net: Name=io37
+Added Pin To Net: NetName=io38 Pin=U1-31
+Added Net: Name=io38
+Added Pin To Net: NetName=io39 Pin=U1-32
+Added Net: Name=io39
+Added Pin To Net: NetName=io40 Pin=U1-33
+Added Net: Name=io40
+Added Pin To Net: NetName=io41 Pin=U1-34
+Added Net: Name=io41
+Added Pin To Net: NetName=io42 Pin=U1-35
+Added Net: Name=io42
+Added Pin To Net: NetName=io45 Pin=U1-26
+Added Net: Name=io45
+Added Pin To Net: NetName=io46 Pin=U1-16
+Added Net: Name=io46
+Added Pin To Net: NetName=io47 Pin=U1-24
+Added Net: Name=io47
+Added Pin To Net: NetName=io48 Pin=U1-25
+Added Net: Name=io48
+Added Pin To Net: NetName=NetD1_2 Pin=D1-2
+Added Pin To Net: NetName=NetD1_2 Pin=D2-2
+Added Pin To Net: NetName=NetD1_2 Pin=V_reg1-VIN
+Added Net: Name=NetD1_2
+Added Pin To Net: NetName=rxd0 Pin=U1-36
+Added Net: Name=rxd0
+Added Pin To Net: NetName=txd0 Pin=U1-37
+Added Net: Name=txd0
+Added Pin To Net: NetName=USB 5V Pin=Conn1-VBUS
+Added Pin To Net: NetName=USB 5V Pin=D1-1
+Added Net: Name=USB 5V
+Added Class: Name=Controller

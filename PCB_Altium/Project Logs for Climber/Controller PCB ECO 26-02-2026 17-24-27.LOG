@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=io19_D- Pin=Conn1-DM
+Removed Pin From Net: NetName=GND Pin=Conn1-fix
+Added Component: Designator=W1(RAD-0.2)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Radial Cap, Thru-Hole; 2 Leads; 0.2 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "RAD-0.2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "24-Mar-1999"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=io19_D- Pin=W1-1
+Added Pin To Net: NetName=USB D- Pin=Conn1-DM
+Added Pin To Net: NetName=USB D- Pin=W1-2
+Added Net: Name=USB D-
+Added Member To Class: ClassName=Controller Member=Component W1 Jumper

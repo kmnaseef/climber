@@ -1,0 +1,6 @@
+Added Component: Designator=Conn1(Type_C_Female_Port_4_Pin)
+Added Pin To Net: NetName=io19_D- Pin=Conn1-DM
+Added Pin To Net: NetName=io20_D+ Pin=Conn1-DP
+Added Pin To Net: NetName=USB GND Pin=Conn1-GND
+Added Pin To Net: NetName=USB 5V Pin=Conn1-VBUS
+Added Member To Class: ClassName=Controller Member=Component Conn1 Type_C_Female_Port_4_Pin

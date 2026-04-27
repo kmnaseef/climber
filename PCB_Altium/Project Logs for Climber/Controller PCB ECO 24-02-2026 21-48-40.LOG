@@ -1,0 +1,18 @@
+Added Component: Designator=Conn1(Type_C_Female_Port_4_Pin)
+Added Component: Designator=D1(SMC)
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "DO-214-AB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "DO-214-AB/SMC; 2 C-Bend Leads; Body 7.9 x 5.9 mm, inc. leads (LxW)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SMC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Sep-1996"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetConn1_GND Pin=Conn1-GND
+Added Pin To Net: NetName=NetConn1_GND Pin=D1-1
+Added Net: Name=NetConn1_GND
+Added Pin To Net: NetName=NetConn1_VBUS Pin=Conn1-VBUS
+Added Pin To Net: NetName=NetConn1_VBUS Pin=D1-2
+Added Net: Name=NetConn1_VBUS
+Added Member To Class: ClassName=Controller Member=Component Conn1 Type_C_Female_Port_4_Pin
+Added Member To Class: ClassName=Controller Member=Component D1 Diode

@@ -1,0 +1,52 @@
+Added Pin To Net: NetName=io08 Pin=U1-12
+Added Net: Name=io08
+Added Pin To Net: NetName=io09 Pin=U1-17
+Added Net: Name=io09
+Added Pin To Net: NetName=io10 Pin=U1-18
+Added Net: Name=io10
+Added Pin To Net: NetName=io11 Pin=U1-19
+Added Net: Name=io11
+Added Pin To Net: NetName=io12 Pin=U1-20
+Added Net: Name=io12
+Added Pin To Net: NetName=io13 Pin=U1-21
+Added Net: Name=io13
+Added Pin To Net: NetName=io14 Pin=U1-22
+Added Net: Name=io14
+Added Pin To Net: NetName=io15 Pin=U1-8
+Added Net: Name=io15
+Added Pin To Net: NetName=io16 Pin=U1-9
+Added Net: Name=io16
+Added Pin To Net: NetName=io17 Pin=U1-10
+Added Net: Name=io17
+Added Pin To Net: NetName=io18 Pin=U1-11
+Added Net: Name=io18
+Added Pin To Net: NetName=io19 Pin=U1-13
+Added Net: Name=io19
+Added Pin To Net: NetName=io20 Pin=U1-14
+Added Net: Name=io20
+Added Pin To Net: NetName=io21 Pin=U1-23
+Added Net: Name=io21
+Added Pin To Net: NetName=io35 Pin=U1-28
+Added Net: Name=io35
+Added Pin To Net: NetName=io36 Pin=U1-29
+Added Net: Name=io36
+Added Pin To Net: NetName=io37 Pin=U1-30
+Added Net: Name=io37
+Added Pin To Net: NetName=io38 Pin=U1-31
+Added Net: Name=io38
+Added Pin To Net: NetName=io39 Pin=U1-32
+Added Net: Name=io39
+Added Pin To Net: NetName=io40 Pin=U1-33
+Added Net: Name=io40
+Added Pin To Net: NetName=io41 Pin=U1-34
+Added Net: Name=io41
+Added Pin To Net: NetName=io42 Pin=U1-35
+Added Net: Name=io42
+Added Pin To Net: NetName=io45 Pin=U1-26
+Added Net: Name=io45
+Added Pin To Net: NetName=io46 Pin=U1-16
+Added Net: Name=io46
+Added Pin To Net: NetName=io47 Pin=U1-24
+Added Net: Name=io47
+Added Pin To Net: NetName=io48 Pin=U1-25
+Added Net: Name=io48

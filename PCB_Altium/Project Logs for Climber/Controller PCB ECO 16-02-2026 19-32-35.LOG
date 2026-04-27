@@ -1,0 +1,12 @@
+Added Pin To Net: NetName=io00 Pin=U1-27
+Added Net: Name=io00
+Added Pin To Net: NetName=io01 Pin=U1-39
+Added Net: Name=io01
+Added Pin To Net: NetName=io02 Pin=U1-38
+Added Net: Name=io02
+Added Pin To Net: NetName=io03 Pin=U1-15
+Added Net: Name=io03
+Added Pin To Net: NetName=rxd0 Pin=U1-36
+Added Net: Name=rxd0
+Added Pin To Net: NetName=txd0 Pin=U1-37
+Added Net: Name=txd0

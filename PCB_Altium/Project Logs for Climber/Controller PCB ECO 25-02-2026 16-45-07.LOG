@@ -1,0 +1,34 @@
+Added Component: Designator=Conn?(Type_C_Female_Port_4_Pin)
+Added Component: Designator=D1(SMC)
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "DO-214-AB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "DO-214-AB/SMC; 2 C-Bend Leads; Body 7.9 x 5.9 mm, inc. leads (LxW)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SMC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Sep-1996"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=D2(SMC)
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "DO-214-AB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "DO-214-AB/SMC; 2 C-Bend Leads; Body 7.9 x 5.9 mm, inc. leads (LxW)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SMC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Sep-1996"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=V_reg1(AMS1117 Breakout Board)
+Added Pin To Net: NetName=io19_D- Pin=Conn?-DM
+Added Pin To Net: NetName=io20_D+ Pin=Conn?-DP
+Added Pin To Net: NetName=Supply GND Pin=Conn?-GND
+Added Pin To Net: NetName=USB 5V Pin=Conn?-VBUS
+Added Pin To Net: NetName=USB 5V Pin=D1-1
+Added Pin To Net: NetName=LDO I/P Pin=D1-2
+Added Pin To Net: NetName=Battery 7.4V Pin=D2-1
+Added Pin To Net: NetName=LDO I/P Pin=D2-2
+Added Pin To Net: NetName=Supply GND Pin=V_reg1-GND
+Added Pin To Net: NetName=LDO I/P Pin=V_reg1-VIN
+Added Member To Class: ClassName=Controller Member=Component Conn? Type_C_Female_Port_4_Pin
+Added Member To Class: ClassName=Controller Member=Component D1 Diode
+Added Member To Class: ClassName=Controller Member=Component D2 Diode
+Added Member To Class: ClassName=Controller Member=Component V_reg1 AMS1117 Breakout Board
